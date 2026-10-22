@@ -4,11 +4,61 @@ Welcome to the sc-complete-metrics wiki!
 
 ### `metrics_core`
 
-_Documentation to be added._
+```python
+metrics_core(
+    adata,
+    adata_int,
+    batch_key,
+    label_key,
+    embed,
+    embed_pre="X_pca",
+    leiden_cluster_key="leiden",
+    kmeans_cluster_key="kmeans",
+    verbose=False,
+    leiden_resolutions=[0.2, 0.4, 0.6, 0.8, 1.0, 1.2, 1.4, 1.6, 1.8, 2.0],
+    kmeans_resolutions=[0.2, 0.4, 0.6, 0.8, 1.0, 1.2, 1.4, 1.6, 1.8, 2.0],
+    metric_kwargs=dict(),
+):
+```
+
+**Parameters**:
+
+| Name | Type | Default | Description |
+|---|---|---|---|
+| `adata` | `ad.AnnData` | _required_ | AnnData object containing the **unintegrated** data. |
+| `adata_int` | `ad.AnnData` | _required_ | AnnData object containing the **integrated** data. |
+| `batch_key` | `str` | _required_ | Key in adata.obs and adata_int.obs containing batch information. |
+| `label_key` | `str` | _required_ | Key in adata.obs and adata_int.obs containing cell type information. |
+| `embed` | `str` | _required_ | Key in adata_int.obsm with integrated embedding. |
+| `embed_pre` | `str` | `"X_pca"` | Key in adata_pre.obsm with the pre-integration embedding. |
+| `leiden_cluster_key` | `str` | `"leiden"` | Prefix for Leiden clustering key in adata_int.obs |
+| `kmeans_cluster_key` | `str` | `"kmeans"` | Prefix for K-means clustering key in adata_int.obs |
+| `leiden_resolutions` | `list[float]` | `[0.2, 0.4, 0.6, 0.8, 1.0, 1.2, 1.4, 1.6, 1.8, 2.0]` | Leiden clustering resolutions to search over for bAMI |
+| `kmeans_resolutions` | `list[float]` | `[0.2, 0.4, 0.6, 0.8, 1.0, 1.2, 1.4, 1.6, 1.8, 2.0]` | K-means resolutions to search over for bAMI. $k = \lceil \text{resolution} \times \text{\# cell types}$ \rceil |
+| `metrics_kwargs` | `dict` | `dict()` | Keyword arguments for individual metrics, whose format is described below. |
+
+**`metric_kwargs` format**:
+
+`metric_kwargs` is a dictionary of dictionaries, where the key is `<metric abbreviation>_kwargs`.
+The corresponding dictionary value are key-value pairs of the parameter and its value.
+For example, `{"scgraphm_kwargs": {"metric": "cosine"}}`.
 
 ### `metrics_all`
 
-_Documentation to be added._
+```python
+metrics_all(adata, adata_int, batch_key, label_key, embed, **kwargs)
+```
+
+**Parameters**:
+
+| Name | Type | Default | Description |
+|---|---|---|---|
+| `adata` | `ad.AnnData` | _required_ | AnnData object containing the **unintegrated** data. |
+| `adata_int` | `ad.AnnData` | _required_ | AnnData object containing the **integrated** data. |
+| `batch_key` | `str` | _required_ | Key in adata.obs and adata_int.obs containing batch information. |
+| `label_key` | `str` | _required_ | Key in adata.obs and adata_int.obs containing cell type information. |
+| `embed` | `str` | _required_ | Key in adata_int.obsm with integrated embedding. |
+| `**kwargs` |  |  | Keyword arguments corresponding to the remaining parameters in `metrics_core`. |
 
 ## Notation
 
