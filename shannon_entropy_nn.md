@@ -18,7 +18,7 @@ shannon_entropy_nn(
 
 ## Description
 
-Shannon entropy by neighbourhood
+Shannon entropy by neighbourhood (CNENT, BNENT)
 
 Compute the batch and cell type Shannon entropy within each cell's
 local neighbourhood.

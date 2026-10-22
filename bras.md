@@ -19,7 +19,7 @@ bras(
 
 ## Description
 
-BRAS.
+BRAS (BRAS)
 
 Wrapper around BRAS from scib-metrics, as defined in
 Rautenstrauch & Ohler, 2025 "Shortcomings of silhouette in single-cell 

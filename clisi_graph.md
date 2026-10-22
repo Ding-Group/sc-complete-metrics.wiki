@@ -24,7 +24,7 @@ clisi_graph(
 
 ## Description
 
-Cell-type LISI (cLISI) score
+Cell-type LISI score (CLISI)
 
 Local Inverse Simpson’s Index metrics adapted from `Korsunsky et al. 2019`_ to run on all full
 feature, embedding and kNN integration outputs via shortest path-based distance computation on single-cell kNN

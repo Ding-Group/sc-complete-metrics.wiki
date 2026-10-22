@@ -16,7 +16,9 @@ davies_bouldin(
 
 ## Description
 
-Davies-Bouldin Score
+Davies-Bouldin index (CLUSTDBI, CDBI)
+
+Computes the Davies-Bouldin index.
 
 ## Metric description: Davies-Bouldin index
 

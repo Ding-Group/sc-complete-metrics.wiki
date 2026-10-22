@@ -17,7 +17,7 @@ corr_mse(
 
 ## Description
 
-Corr-MSE
+Corr-MSE (CORRMSE)
 
 From Yi et al., 2025 "Benchmarking deep learning methods for
 biologically conserved single-cell integration"

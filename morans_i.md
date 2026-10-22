@@ -22,7 +22,7 @@ morans_i(
 
 ## Description
 
-Moran's I
+Moran's I (MORANI)
 
 Proposed by Hrovatin et al. 2025 "Integrating single-cell RNA-seq 
 datasets with substantial batch effects". Moran's I measures whether

@@ -17,7 +17,7 @@ trajectory_conservation(
 
 ## Description
 
-Trajectory conservation score
+Trajectory conservation score (TRAJ)
 
 Trajectory conservation is measured by  spearman’s rank correlation coefficient :math:`s`, between the pseudotime
 values before and after integration.

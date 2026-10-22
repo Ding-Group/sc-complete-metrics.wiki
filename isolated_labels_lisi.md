@@ -18,7 +18,7 @@ isolated_labels_lisi(
 
 ## Description
 
-Isolated label score LISI
+Isolated label score LISI (ISOLISI)
 
 Score how well isolated labels are separated from other labels using the cell-type LISI
 (`~scib.metrics.clisi_graph`).

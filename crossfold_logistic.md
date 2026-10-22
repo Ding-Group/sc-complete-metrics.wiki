@@ -18,7 +18,7 @@ crossfold_logistic(
 
 ## Description
 
-Cross-batch logistic regression
+Cross-batch logistic regression (FLOGREG)
 
 Measures the ability of a logistic regression classifier to predict cell type labels of cells
 from a held-out fold from the remaining folds.

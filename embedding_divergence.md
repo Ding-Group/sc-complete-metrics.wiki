@@ -17,7 +17,7 @@ embedding_divergence(
 
 ## Description
 
-Embedding Divergence
+Embedding Divergence (EMBDIV)
 
 Divergence between embedding distributions from Wang et al., 2019. 
 "BERMUDA: a novel deep transfer learning method for single-cell 

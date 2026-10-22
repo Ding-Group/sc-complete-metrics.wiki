@@ -22,6 +22,8 @@ calc_kBET_across_labels(
 
 ## Description
 
+kBET per cell type (KBET)
+
 Calculate the kBET metric using the Pegasus way, except averaged across labels.
 This approach mirrors the scib kBET which splits up the data into label-specific
 subsets and calculates the kBET per label.

@@ -19,7 +19,7 @@ isolated_labels_asw(
 
 ## Description
 
-Isolated label score ASW
+Isolated label score ASW (ISOASW)
 
 Score how well isolated labels are distinguished from all other labels using the average-width silhouette score
 (ASW) `~scib.metrics.silhouette`.

@@ -16,7 +16,7 @@ batch_shannon_entropy(
 
 ## Description
 
-Batch Shannon entropy by cluster
+Batch Shannon entropy by cluster (BCENT)
 
 Weighted average Shannon entropy of batch labels within each cluster.
 Higher = better batch mixing.

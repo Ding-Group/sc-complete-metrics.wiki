@@ -16,7 +16,7 @@ scaled_variance(
 
 ## Description
 
-Scaled variance
+Scaled variance (SV)
 
 Variance of data from different batches across embedding dimensions,
 from Hsu & Culhane, 2023 "Correspondence analysis for dimension reduction, 

@@ -19,7 +19,7 @@ ari_fixed(
 
 ## Description
 
-ARI fixed
+ARI fixed (ARIF)
 
 Version of ARI where clustering is applied with a very high resolution.
 Clusters are then mapped onto labels based on the most prevalent

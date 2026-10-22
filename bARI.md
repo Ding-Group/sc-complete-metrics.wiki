@@ -15,7 +15,7 @@ bARI(
 
 ## Description
 
-Balanced Adjusted Rand Index
+Balanced Adjusted Rand Index (BARI)
 
 Computes the balanced adjusted Rand index between clustering assignments 
 and true labels from Maan et al., 2024  "Characterizing the impacts of 

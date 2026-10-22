@@ -20,7 +20,7 @@ batch_probing_score(
 
 ## Description
 
-Batch probing score.
+Batch probing score (PROBE, PROBERF, PROBELR)
 
 Computes BPS-RF and BPS-LR metrics for the given embedding from
 Codice et al. 2025 "Probing as a new technique to assess single-cell 

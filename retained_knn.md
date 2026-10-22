@@ -18,7 +18,7 @@ retained_knn(
 
 ## Description
 
-Retained nearest neighbors
+Retained nearest neighbors (RKNN)
 
 Computes the proportion of nearest neighbors in the unintegrated
 data that are kept in the integrated data. From Mandric et al., 2020.

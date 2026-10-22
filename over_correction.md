@@ -17,7 +17,7 @@ over_correction(
 
 ## Description
 
-Over-correction score
+Over-correction score (OCS)
 
 Computes the over-correction score from Xiong et al. 2022
 "Online single-cell data integration through projecting heterogeneous 

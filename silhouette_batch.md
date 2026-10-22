@@ -20,7 +20,7 @@ silhouette_batch(
 
 ## Description
 
-Batch ASW
+Batch ASW (BASW)
 
 Modified average silhouette width (ASW) of batch
 

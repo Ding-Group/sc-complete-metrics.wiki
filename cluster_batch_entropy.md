@@ -15,7 +15,12 @@ cluster_batch_entropy(
 
 ## Description
 
-Cluster batch entropy
+Cluster batch entropy (CRE)
+
+From Barkas et al. 2019 "Joint analysis of heterogeneous single-cell 
+RNA-seq dataset collections"
+
+doi:10.1038/s41592-019-0466-z
 
 ## Metric description: Cluster relative entropy
 

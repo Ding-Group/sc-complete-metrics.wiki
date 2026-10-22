@@ -25,7 +25,7 @@ per_label_pcr_comparison(
 
 ## Description
 
-Per-cell type PCR
+Per-cell type PCR (CPCR)
 
 Principal component regression averaged across cell types
 This presumes that you are computing PCR for batch correction.

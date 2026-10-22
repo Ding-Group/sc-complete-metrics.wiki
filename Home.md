@@ -30,80 +30,79 @@ Other notation and formulae:
 
 ## Metrics
 
-80 functions exported from `scib.metrics`.
+72 functions exported from `scib.metrics`.
 
 | Metric | Module | Summary |
 |---|---|---|
-| [`adgbd`](adgbd) | `adgbd` | Average deviation from global batch distribution. |
-| [`adjusted_wallace_score`](adjusted_wallace_score) | `adjusted_wallace_score` | Adjusted Wallace Score |
-| [`agreement`](agreement) | `agreement` | Agreement score |
-| [`alignment`](alignment) | `alignment` | Alignment score |
+| [`adgbd`](adgbd) | `adgbd` | Average deviation from global batch distribution (ADGBD) |
+| [`adjusted_wallace_score`](adjusted_wallace_score) | `adjusted_wallace_score` | Adjusted Wallace Score (AWC) |
+| [`agreement`](agreement) | `agreement` | Agreement score (AGREE) |
+| [`alignment`](alignment) | `alignment` | Alignment score (ALIGN) |
 | [`ami`](ami) | `ami` | Adjusted Mutual Information (AMI) |
-| [`ari`](ari) | `ari` | Adjusted Rand Index |
-| [`ari_fixed`](ari_fixed) | `ari` | ARI fixed |
-| [`bAMI`](bAMI) | `bAMI` | Balanced Adjusted Mutual Information |
-| [`bARI`](bARI) | `bARI` | Balanced Adjusted Rand Index |
-| [`batch_ari`](batch_ari) | `batch_ari` | Batch ARI |
-| [`batch_probing_score`](batch_probing_score) | `batch_probing_score` | Batch probing score. |
+| [`ari`](ari) | `ari` | Adjusted Rand Index (ARI) |
+| [`ari_fixed`](ari_fixed) | `ari` | ARI fixed (ARIF) |
+| [`bAMI`](bAMI) | `bAMI` | Balanced Adjusted Mutual Information (BAMI) |
+| [`bARI`](bARI) | `bARI` | Balanced Adjusted Rand Index (BARI) |
+| [`batch_ari`](batch_ari) | `batch_ari` | Batch ARI (BATCHARI) |
+| [`batch_probing_score`](batch_probing_score) | `batch_probing_score` | Batch probing score (PROBE, PROBERF, PROBELR) |
 | [`batch_purity`](batch_purity) | `purity` | Batch purity |
-| [`batch_shannon_entropy`](batch_shannon_entropy) | `shannon_entropy_cluster` | Batch Shannon entropy by cluster |
-| [`bras`](bras) | `bras` | BRAS. |
-| [`bv_measure`](bv_measure) | `bv_measure` | Balanced V-measure |
-| [`calc_kBET`](calc_kBET) | `kbet` | Calculate the kBET metric of the data regarding a specific sample attribute and embedding. |
-| [`calc_kBET_across_labels`](calc_kBET_across_labels) | `kbet` | Calculate the kBET metric using the Pegasus way, except averaged across labels. |
-| [`calinski_harabasz`](calinski_harabasz) | `calinski_harabasz` | Compute the Calinski-Harabasz index for cluster evaluation. |
-| [`cell_cycle`](cell_cycle) | `cell_cycle` | Cell cycle conservation score |
-| [`cell_specific_mixing_score`](cell_specific_mixing_score) | `cell_specific_mixing_score` | Cell-specific mixing score |
-| [`celltype_shannon_entropy`](celltype_shannon_entropy) | `shannon_entropy_cluster` | Cell type Shannon entropy by cluster |
-| [`cilisi`](cilisi) | `cilisi` | Average iLISI per cell type. |
-| [`clisi_graph`](clisi_graph) | `lisi` | Cell-type LISI (cLISI) score |
-| [`cluster_batch_entropy`](cluster_batch_entropy) | `cluster_batch_entropy` | Cluster batch entropy |
-| [`compactness`](compactness) | `compactness` | Compactness |
-| [`completeness`](completeness) | `completeness` | Completeness |
-| [`corr_mse`](corr_mse) | `corr_mse` | Corr-MSE |
-| [`crossbatch_knn`](crossbatch_knn) | `crossbatch_knn` | Cross-batch KNN classifier |
-| [`crossbatch_logistic`](crossbatch_logistic) | `crossbatch_logistic` | Cross-batch logistic regression |
-| [`crossfold_knn`](crossfold_knn) | `crossfold_knn` | Cross-fold k-nearest neighbor classification. |
-| [`crossfold_logistic`](crossfold_logistic) | `crossfold_logistic` | Cross-batch logistic regression |
-| [`davies_bouldin`](davies_bouldin) | `davies_bouldin` | Davies-Bouldin Score |
-| [`embedding_divergence`](embedding_divergence) | `embedding_divergence` | Embedding Divergence |
-| [`f1_score_macro`](f1_score_macro) | `f1_score` | Clustering F1 |
-| [`fowlkes_mallows`](fowlkes_mallows) | `fowlkes_mallows` | Fowlkes-Mallows score. |
-| [`graph_connectivity`](graph_connectivity) | `graph_connectivity` | Graph Connectivity |
-| [`homogeneity`](homogeneity) | `homogeneity` | Homogeneity score |
+| [`batch_shannon_entropy`](batch_shannon_entropy) | `shannon_entropy_cluster` | Batch Shannon entropy by cluster (BCENT) |
+| [`bras`](bras) | `bras` | BRAS (BRAS) |
+| [`bv_measure`](bv_measure) | `bv_measure` | Balanced V-measure (BVM) |
+| [`calc_kBET`](calc_kBET) | `kbet` | kBET across all cells (KBETALL) |
+| [`calc_kBET_across_labels`](calc_kBET_across_labels) | `kbet` | kBET per cell type (KBET) |
+| [`calinski_harabasz`](calinski_harabasz) | `calinski_harabasz` | Calinski-Harabasz index (CLUSTCH and CCH) |
+| [`cell_cycle`](cell_cycle) | `cell_cycle` | Cell cycle conservation score (CCC) |
+| [`cell_specific_mixing_score`](cell_specific_mixing_score) | `cell_specific_mixing_score` | Cell-specific mixing score (CSMS) |
+| [`celltype_shannon_entropy`](celltype_shannon_entropy) | `shannon_entropy_cluster` | Cell type Shannon entropy by cluster (CCENT) |
+| [`cilisi`](cilisi) | `cilisi` | Average iLISI per cell type (CILISI) |
+| [`clisi_graph`](clisi_graph) | `lisi` | Cell-type LISI score (CLISI) |
+| [`cluster_batch_entropy`](cluster_batch_entropy) | `cluster_batch_entropy` | Cluster batch entropy (CRE) |
+| [`compactness`](compactness) | `compactness` | Compactness (COMPACT) |
+| [`completeness`](completeness) | `completeness` | Completeness (COMPLETE) |
+| [`corr_mse`](corr_mse) | `corr_mse` | Corr-MSE (CORRMSE) |
+| [`crossbatch_knn`](crossbatch_knn) | `crossbatch_knn` | Cross-batch KNN classifier (BKNN) |
+| [`crossbatch_logistic`](crossbatch_logistic) | `crossbatch_logistic` | Cross-batch logistic regression (BLOGREG) |
+| [`crossfold_knn`](crossfold_knn) | `crossfold_knn` | Cross-fold k-nearest neighbor classification (FKNN) |
+| [`crossfold_logistic`](crossfold_logistic) | `crossfold_logistic` | Cross-batch logistic regression (FLOGREG) |
+| [`davies_bouldin`](davies_bouldin) | `davies_bouldin` | Davies-Bouldin index (CLUSTDBI, CDBI) |
+| [`embedding_divergence`](embedding_divergence) | `embedding_divergence` | Embedding Divergence (EMBDIV) |
+| [`f1_score_macro`](f1_score_macro) | `f1_score` | Clustering F1 (F1) |
+| [`fowlkes_mallows`](fowlkes_mallows) | `fowlkes_mallows` | Fowlkes-Mallows score (FMI) |
+| [`graph_connectivity`](graph_connectivity) | `graph_connectivity` | Graph Connectivity (GC) |
+| [`homogeneity`](homogeneity) | `homogeneity` | Homogeneity score (HOMO) |
 | [`hvg_overlap`](hvg_overlap) | `highly_variable_genes` | Highly variable gene overlap metric. |
-| [`ilisi_graph`](ilisi_graph) | `lisi` | Integration LISI (iLISI) score |
-| [`isolated_labels_asw`](isolated_labels_asw) | `isolated_labels` | Isolated label score ASW |
-| [`isolated_labels_f1`](isolated_labels_f1) | `isolated_labels` | Isolated label score F1 |
-| [`isolated_labels_lisi`](isolated_labels_lisi) | `isolated_labels` | Isolated label score LISI |
-| [`jaccard_index`](jaccard_index) | `jaccard` | Jaccard index |
+| [`ilisi_graph`](ilisi_graph) | `lisi` | Integration LISI score (ILISI) |
+| [`isolated_labels_asw`](isolated_labels_asw) | `isolated_labels` | Isolated label score ASW (ISOASW) |
+| [`isolated_labels_f1`](isolated_labels_f1) | `isolated_labels` | Isolated label score F1 (ISOF1) |
+| [`isolated_labels_lisi`](isolated_labels_lisi) | `isolated_labels` | Isolated label score LISI (ISOLISI) |
+| [`jaccard_index`](jaccard_index) | `jaccard` | Jaccard index (JACC) |
 | [`kBET`](kBET) | `kbet` | kBET score |
-| [`kl_divergence`](kl_divergence) | `kl_divergence` | Nearest neighbor KL divergence |
-| [`ksim`](ksim) | `ksim` | kSIM |
-| [`ldf_diff`](ldf_diff) | `ldf_diff` | ldfDiff |
-| [`lisi_graph`](lisi_graph) | `lisi` | cLISI and iLISI scores |
-| [`matthews_corrcoef`](matthews_corrcoef) | `matthews_corrcoef` | Matthews correlation coefficient |
-| [`mixing`](mixing) | `mixing` | Mixing |
-| [`modularity`](modularity) | `modularity` | Modularity |
-| [`morans_i`](morans_i) | `morans_i` | Moran's I |
-| [`nmi`](nmi) | `nmi` | Normalized mutual information |
-| [`nmi_fixed`](nmi_fixed) | `nmi` | NMI fixed |
-| [`nnmap`](nnmap) | `nnmap` | Nearest-neighbor mean average precision. |
-| [`over_correction`](over_correction) | `over_correction` | Over-correction score |
-| [`pcr_comparison`](pcr_comparison) | `pcr` | Principal component regression score |
-| [`per_label_batch_probing_score`](per_label_batch_probing_score) | `batch_probing_score` | Batch probing score per cell type |
-| [`per_label_pcr_comparison`](per_label_pcr_comparison) | `pcr` | Per-cell type PCR |
-| [`pptpc`](pptpc) | `pptpc` | Proportion of Positive and True Positive Cells |
-| [`pstdb`](pstdb) | `pstdb` | Proportion of nearest neighbors of the same cell type but a different batch. |
-| [`purity`](purity) | `purity` | Purity |
-| [`retained_knn`](retained_knn) | `retained_knn` | Retained nearest neighbors |
-| [`scaled_variance`](scaled_variance) | `scaled_variance` | Scaled variance |
-| [`scgraph`](scgraph) | `sc_graph` | scGraph |
-| [`separation`](separation) | `separation` | Separation |
-| [`shannon_entropy_nn`](shannon_entropy_nn) | `shannon_entropy_nn` | Shannon entropy by neighbourhood |
-| [`silhouette`](silhouette) | `silhouette` | Average silhouette width (ASW) |
-| [`silhouette_batch`](silhouette_batch) | `silhouette` | Batch ASW |
-| [`silhouette_cluster`](silhouette_cluster) | `silhouette` | Cluster silhouette |
-| [`trajectory_conservation`](trajectory_conservation) | `trajectory` | Trajectory conservation score |
-| [`v_measure`](v_measure) | `v_measure` | V-measure |
-| [`variation_of_information`](variation_of_information) | `variation_of_information` | Variation of information |
+| [`kl_divergence`](kl_divergence) | `kl_divergence` | Nearest neighbor KL divergence (KLDIV) |
+| [`ksim`](ksim) | `ksim` | kSIM (KSIM) |
+| [`ldf_diff`](ldf_diff) | `ldf_diff` | ldfDiff (LDFDIFF) |
+| [`matthews_corrcoef`](matthews_corrcoef) | `matthews_corrcoef` | Matthews correlation coefficient (MCC) |
+| [`mixing`](mixing) | `mixing` | Mixing (MIX) |
+| [`modularity`](modularity) | `modularity` | Modularity (MODULARITY) |
+| [`morans_i`](morans_i) | `morans_i` | Moran's I (MORANI) |
+| [`nmi`](nmi) | `nmi` | Normalized mutual information (NMI) |
+| [`nmi_fixed`](nmi_fixed) | `nmi` | NMI fixed (NMIF) |
+| [`nnmap`](nnmap) | `nnmap` | Nearest-neighbor mean average precision (NNMAP) |
+| [`over_correction`](over_correction) | `over_correction` | Over-correction score (OCS) |
+| [`pcr_comparison`](pcr_comparison) | `pcr` | Principal component regression score (PCR) |
+| [`per_label_batch_probing_score`](per_label_batch_probing_score) | `batch_probing_score` | Batch probing score per cell type (CPROBE, CPROBERF, CPROBELR) |
+| [`per_label_pcr_comparison`](per_label_pcr_comparison) | `pcr` | Per-cell type PCR (CPCR) |
+| [`pptpc`](pptpc) | `pptpc` | Proportion of Positive and True Positive Cells (PPTPC) |
+| [`pstdb`](pstdb) | `pstdb` | Proportion of nearest neighbors of the same cell type but a different batch (PSTDB) |
+| [`purity`](purity) | `purity` | Purity (PURITY) |
+| [`retained_knn`](retained_knn) | `retained_knn` | Retained nearest neighbors (RKNN) |
+| [`scaled_variance`](scaled_variance) | `scaled_variance` | Scaled variance (SV) |
+| [`scgraph`](scgraph) | `sc_graph` | scGraph (SCGRAPH, SCGRAPHP, SCGRAPHM) |
+| [`separation`](separation) | `separation` | Separation (SEPARATION) |
+| [`shannon_entropy_nn`](shannon_entropy_nn) | `shannon_entropy_nn` | Shannon entropy by neighbourhood (CNENT, BNENT) |
+| [`silhouette`](silhouette) | `silhouette` | Average silhouette width (CASW) |
+| [`silhouette_batch`](silhouette_batch) | `silhouette` | Batch ASW (BASW) |
+| [`silhouette_cluster`](silhouette_cluster) | `silhouette` | Cluster silhouette (CLUSTASW) |
+| [`trajectory_conservation`](trajectory_conservation) | `trajectory` | Trajectory conservation score (TRAJ) |
+| [`v_measure`](v_measure) | `v_measure` | V-measure (VM) |
+| [`variation_of_information`](variation_of_information) | `variation_of_information` | Variation of information (VI) |

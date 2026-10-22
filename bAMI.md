@@ -15,7 +15,7 @@ bAMI(
 
 ## Description
 
-Balanced Adjusted Mutual Information
+Balanced Adjusted Mutual Information (BAMI)
 
 Computes the balanced adjusted mutual information between clustering 
 assignments and true labels from Maan et al., 2024 "Characterizing

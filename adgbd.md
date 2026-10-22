@@ -17,7 +17,7 @@ adgbd(
 
 ## Description
 
-Average deviation from global batch distribution.
+Average deviation from global batch distribution (ADGBD)
 
 Computes the average deviation from global batch distribution
 proposed by Qian et al. 2022 "scINSIGHT for interpreting single-cell 

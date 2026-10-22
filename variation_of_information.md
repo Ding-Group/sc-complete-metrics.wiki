@@ -16,7 +16,7 @@ variation_of_information(
 
 ## Description
 
-Variation of information
+Variation of information (VI)
 
 ## Metric description: Variation of information
 

@@ -18,7 +18,7 @@ pptpc(
 
 ## Description
 
-Proportion of Positive and True Positive Cells
+Proportion of Positive and True Positive Cells (PPTPC)
 
 From Wang et al. 2021 "iMAP: integration of multiple single-cell datasets 
 by adversarial paired transfer networks"

@@ -15,7 +15,7 @@ jaccard_index(
 
 ## Description
 
-Jaccard index
+Jaccard index (JACC)
 
 Computes the micro-averaged Jaccard index between clustering assignments and true labels.
 Each cluster is first mapped to the most frequent true label among its cells (majority voting), and the

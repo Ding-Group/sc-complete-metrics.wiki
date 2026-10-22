@@ -23,7 +23,7 @@ cilisi(
 
 ## Description
 
-Average iLISI per cell type.
+Average iLISI per cell type (CILISI)
 
 ## Metric description: Cell type aware iLISI
 

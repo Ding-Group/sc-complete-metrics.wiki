@@ -15,7 +15,7 @@ modularity(
 
 ## Description
 
-Modularity
+Modularity (MODULARITY)
 
 Compute the modularity of a clustering assignment.
 

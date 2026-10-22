@@ -19,7 +19,7 @@ nmi_fixed(
 
 ## Description
 
-NMI fixed
+NMI fixed (NMIF)
 
 Version of NMI where clustering is applied with a very high resolution.
 Clusters are then mapped onto labels based on the most prevalent

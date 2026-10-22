@@ -20,7 +20,7 @@ ldf_diff(
 
 ## Description
 
-ldfDiff
+ldfDiff (LDFDIFF)
 
 Computes the ldfDiff metric from Lutge et al., "CellMixS: quantifying
 and visualizing batch effects in single-cell RNA-seq data",

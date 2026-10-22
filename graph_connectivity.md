@@ -18,7 +18,7 @@ graph_connectivity(
 
 ## Description
 
-Graph Connectivity
+Graph Connectivity (GC)
 
 Quantify the connectivity of the subgraph per cell type label.
 The final score is the average for all cell type labels :math:`C`, according to the equation:
@@ -69,7 +69,7 @@ _See [Notation](Home#notation) on the Home page for the symbols used above._
 
 ## Returns
 
-_Not documented._
+Graph connectivity score
 
 ## Notes and examples
 

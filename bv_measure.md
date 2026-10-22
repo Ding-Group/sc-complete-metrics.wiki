@@ -15,7 +15,7 @@ bv_measure(
 
 ## Description
 
-Balanced V-measure
+Balanced V-measure (BVM)
 
 Computes the balanced V-measure between clustering assignments
 and true labels from Maan et al., 2024 "Characterizing

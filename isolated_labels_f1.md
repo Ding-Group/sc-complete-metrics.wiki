@@ -21,7 +21,7 @@ isolated_labels_f1(
 
 ## Description
 
-Isolated label score F1
+Isolated label score F1 (ISOF1)
 
 Score how well isolated labels are distinguished from other labels by data-driven clustering.
 The F1 score is used to evaluate clustering with respect to the ground truth labels.

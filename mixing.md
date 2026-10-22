@@ -18,7 +18,7 @@ mixing(
 
 ## Description
 
-Mixing
+Mixing (MIX)
 
 Extent of mixing of neighbors from Stuart et al., 2019.
 "Comprehensive integration of single-cell data"

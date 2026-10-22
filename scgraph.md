@@ -22,7 +22,7 @@ scgraph(
 
 ## Description
 
-scGraph
+scGraph (SCGRAPH, SCGRAPHP, SCGRAPHM)
 
 The scGraph metric that measures whether distances in the integrated
 embedding space reflect distances in unintegrated PCA space. From

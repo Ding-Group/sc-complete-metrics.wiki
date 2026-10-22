@@ -23,7 +23,7 @@ ilisi_graph(
 
 ## Description
 
-Integration LISI (iLISI) score
+Integration LISI score (ILISI)
 
 Local Inverse Simpson's Index metrics adapted from `Korsunsky et al. 2019`_ to run on all full
 feature, embedding and kNN integration outputs via shortest path-based distance computation on single-cell kNN

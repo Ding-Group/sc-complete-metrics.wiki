@@ -16,7 +16,7 @@ separation(
 
 ## Description
 
-Separation
+Separation (SEPARATION)
 
 Compute the average inter-cluster distance (separation).
 

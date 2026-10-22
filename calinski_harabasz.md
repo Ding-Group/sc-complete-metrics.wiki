@@ -16,8 +16,9 @@ calinski_harabasz(
 
 ## Description
 
-Compute the Calinski-Harabasz index for cluster evaluation.
+Calinski-Harabasz index (CLUSTCH and CCH)
 
+Compute the Calinski-Harabasz index for cluster evaluation.
 A higher Calinski-Harabasz score relates to a model with better defined clusters.
 
 ## Metric description: Calinski-Harabasz index

@@ -23,7 +23,7 @@ per_label_batch_probing_score(
 
 ## Description
 
-Batch probing score per cell type
+Batch probing score per cell type (CPROBE, CPROBERF, CPROBELR)
 
 Computes the batch probing score for each cell type that has
 at least `min_cells`. Batch probing scores are averaged across

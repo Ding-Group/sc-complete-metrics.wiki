@@ -16,7 +16,7 @@ celltype_shannon_entropy(
 
 ## Description
 
-Cell type Shannon entropy by cluster
+Cell type Shannon entropy by cluster (CCENT)
 
 Weighted average Shannon entropy of cell type labels within each cluster.
 

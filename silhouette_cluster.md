@@ -18,7 +18,7 @@ silhouette_cluster(
 
 ## Description
 
-Cluster silhouette
+Cluster silhouette (CLUSTASW)
 
 Computes the traditional average silhouette width given cluster labels.
 

@@ -15,7 +15,7 @@ homogeneity(
 
 ## Description
 
-Homogeneity score
+Homogeneity score (HOMO)
 
 Computes the homogeneity score.
 

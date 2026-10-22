@@ -15,7 +15,7 @@ purity(
 
 ## Description
 
-Purity
+Purity (PURITY)
 
 Calculates the cluster purity score for cell type.
 

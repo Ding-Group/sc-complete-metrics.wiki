@@ -16,7 +16,7 @@ ari(
 
 ## Description
 
-Adjusted Rand Index
+Adjusted Rand Index (ARI)
 
 The adjusted rand index is a chance-adjusted rand index, which evaluates the pair-wise accuracy of clustering vs.
 ground truth label assignments.

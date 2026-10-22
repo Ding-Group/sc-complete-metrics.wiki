@@ -24,7 +24,7 @@ cell_cycle(
 
 ## Description
 
-Cell cycle conservation score
+Cell cycle conservation score (CCC)
 
 Compare the variance contribution of S-phase and G2/M-phase cell cycle scores before and
 after integration. Cell cycle scores are computed per batch on the unintegrated data set,

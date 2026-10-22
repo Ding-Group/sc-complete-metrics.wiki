@@ -15,9 +15,9 @@ matthews_corrcoef(
 
 ## Description
 
-Matthews correlation coefficient
+Matthews correlation coefficient (MCC)
 
-Compute the Matthews correlation coefficient (MCC) between predicted clusters and true labels.
+Compute the Matthews correlation coefficient between predicted clusters and true labels.
 
 ## Metric description: Matthews correlation coefficient
 

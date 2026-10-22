@@ -20,9 +20,14 @@ calc_kBET(
 
 ## Description
 
-Calculate the kBET metric of the data regarding a specific sample attribute and embedding.
+kBET across all cells (KBETALL)
 
-The kBET metric is defined in [Büttner18]_, which measures if cells from different samples mix well in their local neighborhood.
+Calculate the kBET metric without attention to the cell type labels.
+The kBET metric is defined in Buttner et al. 2018, which measures if cells
+from different samples mix well in their local neighborhood.
+"A test metric for assessing single-cell RNA-seq batch correction"
+
+doi:10.1038/s41592-018-0254-1
 
 ## Metric description: k-nearest neighbor batch effect test
 

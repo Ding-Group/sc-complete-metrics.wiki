@@ -17,7 +17,7 @@ silhouette(
 
 ## Description
 
-Average silhouette width (ASW)
+Average silhouette width (CASW)
 
 Wrapper for sklearn silhouette function values range from [-1, 1] with
 

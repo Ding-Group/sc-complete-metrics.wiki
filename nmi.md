@@ -17,7 +17,7 @@ nmi(
 
 ## Description
 
-Normalized mutual information
+Normalized mutual information (NMI)
 
 The normalized mutual information is a version of the mutual information corrected by the entropy of clustering and
 ground truth labels (e.g. cell type).

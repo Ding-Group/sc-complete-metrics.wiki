@@ -16,7 +16,7 @@ compactness(
 
 ## Description
 
-Compactness
+Compactness (COMPACT)
 
 Computes the average intra-cluster distance.
 

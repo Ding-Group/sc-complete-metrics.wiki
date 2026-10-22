@@ -15,7 +15,10 @@ fowlkes_mallows(
 
 ## Description
 
-Fowlkes-Mallows score.
+Fowlkes-Mallows score (FMI)
+
+Computes the Fowlkes-Mallows score between the groundtruth
+cell type labels and the cluster assignments.
 
 ## Metric description: Fowlkes-Mallows index
 

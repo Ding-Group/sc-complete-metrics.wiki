@@ -16,7 +16,7 @@ adjusted_wallace_score(
 
 ## Description
 
-Adjusted Wallace Score
+Adjusted Wallace Score (AWC)
 
 Computes the Adjusted Wallace score from Severiano et al., 2011
 "Adjusted Wallace coefficient as a measure of congruence between typing methods"

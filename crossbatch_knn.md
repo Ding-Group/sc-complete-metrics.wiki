@@ -18,7 +18,7 @@ crossbatch_knn(
 
 ## Description
 
-Cross-batch KNN classifier
+Cross-batch KNN classifier (BKNN)
 
 Train classifier on all but one batch, test on the held out one.
 Returns average accuracy over all batch pairs.

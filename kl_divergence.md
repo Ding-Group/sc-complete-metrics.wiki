@@ -17,7 +17,7 @@ kl_divergence(
 
 ## Description
 
-Nearest neighbor KL divergence
+Nearest neighbor KL divergence (KLDIV)
 
 Compute average KL divergence between local and global batch distribution
 in nearest neighborhoods.

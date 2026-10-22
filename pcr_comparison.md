@@ -22,7 +22,7 @@ pcr_comparison(
 
 ## Description
 
-Principal component regression score
+Principal component regression score (PCR)
 
 Compare the explained variance before and after integration using `~scib.metrics.pc_regression`.
 Return either the difference of variance contribution before and after integration

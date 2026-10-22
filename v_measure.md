@@ -15,7 +15,7 @@ v_measure(
 
 ## Description
 
-V-measure
+V-measure (VM)
 
 Computes the V-measure between clustering assignments and true labels.
 The V-measure is the harmonic mean of homogeneity and completeness, and ranges from 0 to 1.

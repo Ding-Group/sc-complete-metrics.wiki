@@ -15,7 +15,7 @@ batch_ari(
 
 ## Description
 
-Batch ARI
+Batch ARI (BATCHARI)
 
 Computes the adjusted Rand index between clustering assignments 
 and batch labels instead of cell type labels. A low ARI indicates 

@@ -15,7 +15,9 @@ completeness(
 
 ## Description
 
-Completeness
+Completeness (COMPLETE)
+
+Calculates the completeness score.
 
 ## Metric description: Completeness
 
