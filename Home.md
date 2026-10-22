@@ -30,7 +30,7 @@ Other notation and formulae:
 
 ## Metrics
 
-72 functions exported from `scib.metrics`.
+71 functions exported from `scib.metrics`.
 
 | Metric | Module | Summary |
 |---|---|---|
@@ -45,7 +45,7 @@ Other notation and formulae:
 | [`bARI`](bARI) | `bARI` | Balanced Adjusted Rand Index (BARI) |
 | [`batch_ari`](batch_ari) | `batch_ari` | Batch ARI (BATCHARI) |
 | [`batch_probing_score`](batch_probing_score) | `batch_probing_score` | Batch probing score (PROBE, PROBERF, PROBELR) |
-| [`batch_purity`](batch_purity) | `purity` | Batch purity |
+| [`batch_purity`](batch_purity) | `purity` | Batch purity (BP) |
 | [`batch_shannon_entropy`](batch_shannon_entropy) | `shannon_entropy_cluster` | Batch Shannon entropy by cluster (BCENT) |
 | [`bras`](bras) | `bras` | BRAS (BRAS) |
 | [`bv_measure`](bv_measure) | `bv_measure` | Balanced V-measure (BVM) |
@@ -77,7 +77,6 @@ Other notation and formulae:
 | [`isolated_labels_f1`](isolated_labels_f1) | `isolated_labels` | Isolated label score F1 (ISOF1) |
 | [`isolated_labels_lisi`](isolated_labels_lisi) | `isolated_labels` | Isolated label score LISI (ISOLISI) |
 | [`jaccard_index`](jaccard_index) | `jaccard` | Jaccard index (JACC) |
-| [`kBET`](kBET) | `kbet` | kBET score |
 | [`kl_divergence`](kl_divergence) | `kl_divergence` | Nearest neighbor KL divergence (KLDIV) |
 | [`ksim`](ksim) | `ksim` | kSIM (KSIM) |
 | [`ldf_diff`](ldf_diff) | `ldf_diff` | ldfDiff (LDFDIFF) |

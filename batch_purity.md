@@ -15,7 +15,7 @@ batch_purity(
 
 ## Description
 
-Batch purity
+Batch purity (BP)
 
 Calculates the cluster purity for batch labels.
 
