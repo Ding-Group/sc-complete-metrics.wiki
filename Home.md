@@ -34,7 +34,7 @@ metrics_core(
 | `leiden_cluster_key` | `str` | `"leiden"` | Prefix for Leiden clustering key in adata_int.obs |
 | `kmeans_cluster_key` | `str` | `"kmeans"` | Prefix for K-means clustering key in adata_int.obs |
 | `leiden_resolutions` | `list[float]` | `[0.2, 0.4, 0.6, 0.8, 1.0, 1.2, 1.4, 1.6, 1.8, 2.0]` | Leiden clustering resolutions to search over for bAMI |
-| `kmeans_resolutions` | `list[float]` | `[0.2, 0.4, 0.6, 0.8, 1.0, 1.2, 1.4, 1.6, 1.8, 2.0]` | K-means resolutions to search over for bAMI. $k = \lceil \text{resolution} \times \text{\# cell types}$ \rceil |
+| `kmeans_resolutions` | `list[float]` | `[0.2, 0.4, 0.6, 0.8, 1.0, 1.2, 1.4, 1.6, 1.8, 2.0]` | K-means resolutions to search over for bAMI. $k = \lceil \text{resolution} \times \text{num cell types}$ \rceil |
 | `metrics_kwargs` | `dict` | `dict()` | Keyword arguments for individual metrics, whose format is described below. |
 
 **`metric_kwargs` format**:
