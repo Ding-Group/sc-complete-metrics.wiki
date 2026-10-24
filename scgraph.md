@@ -17,7 +17,7 @@ scgraph(
     thres_batch: int = 100,
     thres_celltype: int = 10,
     pca_comps: int = 10,
-) -> float
+) -> tuple[float]
 ```
 
 ## Description
@@ -48,6 +48,11 @@ scGraph measures the extent to which cell types are embedded in a biologically c
 
 scGraph first excludes cell types with fewer than `thres_celltype` cells and batches with fewer than `thres_batch` cells. For each batch, scGraph computes a 10-dimensional PCA embedding using 1000 highly variable genes. Then, scGraph computes the pairwise distances between cell type centroids in the PCA embedding. The pairwise cell type distances are averaged across all batches. The averaged pairwise distances are normalized per cell type by dividing by the maximum distance. Let $BC_{t,\cdot} \in \mathbb{R}^{N_T}$ be the normalized average distance from cell type $t$ to every cell type.
 
+In SCGRAPHP and SCGRAPHM, these distances are computed using Fisher-Rao distances, modeling cells
+as either independent Poisson distributions (SCGRAPHP) or a multinomial distribution.
+The distribution parameters are fit to each pseudobulked cell type, where each cell is an observation for
+maximum likelihood estimation.
+
 On the integrated embeddings, pairwise cell type centroid distances are computed. The distances are also normalized per cell type by dividing by the maximum distance. Let $IC_{t,\cdot} \in \mathbb{R}^{N_T}$ be the normalized distance from cell type $t$ to every cell type in the integrated embedding.
 
 The final scGraph metric is the correlation between cell type distances,
@@ -75,7 +80,7 @@ _See [Notation](Home#notation) on the Home page for the symbols used above._
 
 ## Returns
 
-scGraph score
+Tuple of scGraph score (Spearman correlation, Pearson correlation, and weighted correlation)
 
 ---
 [← Back to Home](Home)
