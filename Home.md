@@ -107,7 +107,7 @@ Other notation and formulae:
 | [`celltype_shannon_entropy`](celltype_shannon_entropy) | `shannon_entropy_cluster` | Cell type Shannon entropy by cluster (CCENT) |
 | [`cilisi`](cilisi) | `cilisi` | Average iLISI per cell type (CILISI) |
 | [`clisi_graph`](clisi_graph) | `lisi` | Cell-type LISI score (CLISI) |
-| [`cluster_batch_entropy`](cluster_batch_entropy) | `cluster_batch_entropy` | Cluster batch entropy (CRE) |
+| [`cluster_batch_entropy`](cluster_batch_entropy) | `cluster_batch_entropy` | Cluster relative entropy (CRE) |
 | [`compactness`](compactness) | `compactness` | Compactness (COMPACT) |
 | [`completeness`](completeness) | `completeness` | Completeness (COMPLETE) |
 | [`corr_mse`](corr_mse) | `corr_mse` | Corr-MSE (CORRMSE) |
