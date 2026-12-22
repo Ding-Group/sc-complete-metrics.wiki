@@ -114,7 +114,7 @@ Other notation and formulae:
 | [`crossbatch_knn`](crossbatch_knn) | `crossbatch_knn` | Cross-batch KNN classifier (BKNN) |
 | [`crossbatch_logistic`](crossbatch_logistic) | `crossbatch_logistic` | Cross-batch logistic regression (BLOGREG) |
 | [`crossfold_knn`](crossfold_knn) | `crossfold_knn` | Cross-fold k-nearest neighbor classification (FKNN) |
-| [`crossfold_logistic`](crossfold_logistic) | `crossfold_logistic` | Cross-batch logistic regression (FLOGREG) |
+| [`crossfold_logistic`](crossfold_logistic) | `crossfold_logistic` | Cross-fold logistic regression (FLOGREG) |
 | [`davies_bouldin`](davies_bouldin) | `davies_bouldin` | Davies-Bouldin index (CLUSTDBI, CDBI) |
 | [`embedding_divergence`](embedding_divergence) | `embedding_divergence` | Embedding Divergence (EMBDIV) |
 | [`f1_score_macro`](f1_score_macro) | `f1_score` | Clustering F1 (F1) |
