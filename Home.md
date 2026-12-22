@@ -109,7 +109,7 @@ Other notation and formulae:
 | [`clisi_graph`](clisi_graph) | `lisi` | Cell-type LISI score (CLISI) |
 | [`cluster_batch_entropy`](cluster_batch_entropy) | `cluster_batch_entropy` | Cluster relative entropy (CRE) |
 | [`compactness`](compactness) | `compactness` | Compactness (COMPACT) |
-| [`completeness`](completeness) | `completeness` | Completeness (COMPLETE) |
+| [`completeness`](completeness) | `completeness` | Completeness (COMP) |
 | [`corr_mse`](corr_mse) | `corr_mse` | Corr-MSE (CORRMSE) |
 | [`crossbatch_knn`](crossbatch_knn) | `crossbatch_knn` | Cross-batch KNN classifier (BKNN) |
 | [`crossbatch_logistic`](crossbatch_logistic) | `crossbatch_logistic` | Cross-batch logistic regression (BLOGREG) |
